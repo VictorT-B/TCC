@@ -1,0 +1,4 @@
+[0.006s][info][gc] Using Serial
+[0.052s][info][gc] GC(0) Pause Young (Allocation Failure) 14M->13M(46M) 12.613ms
+[0.066s][info][gc] GC(1) Pause Young (Allocation Failure) 24M->24M(46M) 13.062ms
+[0.170s][info][gc] GC(2) Pause Full (Allocation Failure) 37M->23M(46M) 36.823ms
